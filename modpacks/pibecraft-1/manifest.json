@@ -1,6 +1,6 @@
 {
   "id": "pibecraft-1",
-  "version": "2026.12.26-2",
+  "version": "2026.12.26-3",
   "minecraft": "1.20.1",
   "loader": {
     "type": "forge",
@@ -16,7 +16,7 @@
     "minMB": 4096,
     "recommendedMB": 6144
   },
-  "news": "Bienvenidos a PibeCraft. Mundo nuevo desde el 25/12. Tocá JUGAR y listo.",
+  "news": "NUEVO: llegó el MAZO y las TRIAL CHAMBERS (mod Tricky Trials Backport). Las trial chambers aparecen bajo tierra en zonas del mapa que todavía no exploraron. Tocá JUGAR y se actualiza solo.",
   "files": [
     {
       "path": "mods/A8_Cars_Final_Run_1.3.33.jar",
@@ -139,6 +139,12 @@
       "size": 1181413
     },
     {
+      "path": "mods/copperagebackport-forge-1.20.1-0.1.5.1-pre.jar",
+      "url": "https://cdn.modrinth.com/data/a1llHwl4/versions/3dHAZG6E/copperagebackport-forge-1.20.1-0.1.5.1-pre.jar",
+      "sha1": "42b59bbbbaf02a343666b6b35197ec4bf8d1d6fa",
+      "size": 2831149
+    },
+    {
       "path": "mods/corpse-forge-1.20.1-1.0.23.jar",
       "url": "https://cdn.modrinth.com/data/WrpuIfhw/versions/7fc0hJN6/corpse-forge-1.20.1-1.0.23.jar",
       "sha1": "78a776f057588a84a86c57dbe376b9b26f69f2c4",
@@ -253,6 +259,12 @@
       "size": 181437
     },
     {
+      "path": "mods/sherdsapi-neoforge-1.20.1-4.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/nOUYhAZV/versions/7bjHviJn/sherdsapi-neoforge-1.20.1-4.0.4.jar",
+      "sha1": "48a8f719763f11ecc1d553891f1adc778644c277",
+      "size": 135147
+    },
+    {
       "path": "mods/simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/Na6e94J1/simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
       "sha1": "7e8b9cc255f57df9ed00b507435308d600aebc24",
@@ -295,6 +307,18 @@
       "size": 41663156
     },
     {
+      "path": "mods/trickytrialsbackport-forge-2026.1.jar",
+      "url": "https://cdn.modrinth.com/data/lgEtxZFL/versions/uMHYcT2B/trickytrialsbackport-forge-2026.1.jar",
+      "sha1": "b43539fbfb2fb250d69de6d41d40f0f4e550267f",
+      "size": 49343654
+    },
+    {
+      "path": "mods/trimmed-forge-1.20.1-2.1.4-all.jar",
+      "url": "https://cdn.modrinth.com/data/q8k4zHw5/versions/CVoDl2Jp/trimmed-forge-1.20.1-2.1.4-all.jar",
+      "sha1": "41a2373a373a1eda8e5a740f47cf4967256ddc4a",
+      "size": 347532
+    },
+    {
       "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
       "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar",
       "sha1": "61952fb248a9689fe46d5ffb223fcc41e31fef1a",
@@ -314,7 +338,7 @@
     },
     {
       "path": "config/mtsconfigclient.json",
-      "url": "https://raw.githubusercontent.com/facundocarbajal2-dev/pibecraft-modpacks/8c370aace3fe45b6e287fc0c9e14bed597b07463/modpacks/pibecraft-1/files/config/mtsconfigclient.json",
+      "url": "https://raw.githubusercontent.com/facundocarbajal2-dev/pibecraft-modpacks/6f6a0b21a2359f353eb157633d241fda65410986/modpacks/pibecraft-1/files/config/mtsconfigclient.json",
       "sha1": "16a752a609b25ef99a3b0435267b6dd5178748f9",
       "size": 25554,
       "mode": "once"
