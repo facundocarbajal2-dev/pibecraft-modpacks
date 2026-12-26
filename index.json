@@ -1,0 +1,12 @@
+{
+  "launcherMinVersion": "1.0.0",
+  "modpacks": [
+    {
+      "id": "pibecraft-1",
+      "name": "PibeCraft",
+      "description": "Magia, dragones, autos y aviones",
+      "icon": "modpacks/pibecraft-1/icon.png",
+      "manifest": "modpacks/pibecraft-1/manifest.json"
+    }
+  ]
+}
