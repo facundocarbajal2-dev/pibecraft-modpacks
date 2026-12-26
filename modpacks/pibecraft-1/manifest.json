@@ -1,6 +1,6 @@
 {
   "id": "pibecraft-1",
-  "version": "2026.12.26-1",
+  "version": "2026.12.26-2",
   "minecraft": "1.20.1",
   "loader": {
     "type": "forge",
@@ -314,7 +314,7 @@
     },
     {
       "path": "config/mtsconfigclient.json",
-      "url": "https://raw.githubusercontent.com/facundocarbajal2-dev/pibecraft-modpacks/main/modpacks/pibecraft-1/files/config/mtsconfigclient.json",
+      "url": "https://raw.githubusercontent.com/facundocarbajal2-dev/pibecraft-modpacks/8c370aace3fe45b6e287fc0c9e14bed597b07463/modpacks/pibecraft-1/files/config/mtsconfigclient.json",
       "sha1": "16a752a609b25ef99a3b0435267b6dd5178748f9",
       "size": 25554,
       "mode": "once"
